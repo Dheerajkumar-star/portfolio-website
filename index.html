@@ -1,61 +1,198 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dheeraj Portfolio</title>
-    <style>
-      body {
-        font-family: Arial, sans-serif;
-        background: linear-gradient(to right, #4facfe, #00f2fe);
-        margin: 0;
-        padding: 0;
-        text-align: center;
-        color: white;
-      }
-      header {
-        padding: 50px;
-      }
-      h1 {
-        font-size: 40px;
-      }
-      p {
-        font-size: 18px;
-      }
-      .btn {
-        background: white;
-        color: #333;
-        padding: 10px 20px;
-        border: none;
-        border-radius: 20px;
-        cursor: pointer;
-        font-size: 16px;
-      }
-      .btn:hover {
-        background: #333;
-        color: white;
-      }
-      footer {
-        margin-top: 50px;
-        padding: 20px;
-      }
-    </style>
-  </head>
-  <body>
-    <header>
-      <h1>Hi, I'm Dheeraj 👋</h1>
-      <p>Full Stack Developer | MERN Stack Learner</p>
-      <button class="btn" onclick="showMessage()">Click Me</button>
-    </header>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dheeraj Portfolio</title>
 
-    <footer>
-      <p>© 2026 Dheeraj Kumar</p>
-    </footer>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
 
-    <script>
-      function showMessage() {
-        alert("Welcome to my portfolio 🚀");
-      }
-    </script>
-  </body>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    /* NAVBAR */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 50px;
+      background: #020617;
+      position: sticky;
+      top: 0;
+    }
+
+    nav h2 {
+      color: #38bdf8;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+    }
+
+    nav ul li a:hover {
+      color: #38bdf8;
+    }
+
+    /* HERO */
+    header {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to right, #1e3a8a, #0ea5e9);
+    }
+
+    header h1 {
+      font-size: 45px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background: white;
+      color: #111;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #38bdf8;
+    }
+
+    /* SKILLS */
+    .skills span {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 15px;
+      background: #1e293b;
+      border-radius: 20px;
+    }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2>Dheeraj</h2>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header>
+    <h1>Hi, I'm Dheeraj 👋</h1>
+    <p>Full Stack Developer | MERN Stack Learner</p>
+    <button class="btn" onclick="showMessage()">Hire Me</button>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a passionate developer learning MERN stack and building real-world projects.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>React</span>
+      <span>Node.js</span>
+      <span>MongoDB</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Attendance System</h3>
+        <p>Track student attendance with dashboard.</p>
+      </div>
+      <div class="card">
+        <h3>Smart MCQ Platform</h3>
+        <p>AI-based quiz system.</p>
+      </div>
+      <div class="card">
+        <h3>Task Tracker</h3>
+        <p>Manage daily tasks efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: your-email@example.com</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Dheeraj Kumar</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Thanks for visiting my portfolio 🚀");
+    }
+  </script>
+
+</body>
 </html>
